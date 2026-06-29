@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "MultiHighlight Pro",
+  "version": "1.0.0",
+  "description": "Công cụ tìm kiếm và tô sáng nhiều từ khóa cùng lúc bằng các màu sắc khác nhau, lưu trữ danh sách từ khóa thông minh.",
+
+  "icons": {
+    "16": "logo/hamster-meme-goofy-hamster.png",
+    "48": "logo/hamster-meme-goofy-hamster.png",
+    "128": "logo/hamster-meme-goofy-hamster.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "MultiHighlight Pro"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+F",
+        "mac": "Command+Shift+F"
+      },
+      "description": "Mở MultiHighlight Pro"
+    }
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["scripts/content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/qr/*",
+        "assets/gif/*",
+        "logo/*"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
