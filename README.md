@@ -2,7 +2,7 @@
   <img src="logo/hamster-meme-goofy-hamster.png" width="120" alt="MultiHighlight Pro Logo" />
 </p>
 
-<h1 align="center">✨ MultiHighlight Pro</h1>
+<h1 align="center">MultiHighlight Pro</h1>
 
 <p align="center">
   <strong>Tiện ích mở rộng dành riêng cho trình duyệt Google Chrome giúp tìm kiếm & tô sáng (highlight) nhiều từ khóa cùng lúc bằng các màu sắc khác nhau trên mọi trang web. Không cần Ctrl+F thủ công.</strong>
